@@ -13,7 +13,7 @@
 * Soundboard of **Squanks™**. 
 
 ## Calendar Features:
-* Cheeki wombats™ (Reminds us of inappropriate events and steal our current events).
+* **Cheeki wombats™** (Reminds us of inappropriate events and steal our current events).
 
 ## Additional Features:
 * Wombats populate the app and migrate.
