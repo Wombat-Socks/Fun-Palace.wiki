@@ -3,7 +3,7 @@
 
 ## Füd Featüres:
 * The Big-Cheap-Close-Leonardo's Matrix (Graphing the places we wanna eat at).
-* Bert (Our Machine Learning predictions and suggestions system for Füd). 
+* 'Bert (Our Machine Learning predictions and suggestions system for Füd). 
 * Bert provides predictions using our own measuring unit, **The WohmB™ (Ü)**. 
 * Poop tracker connected to the meals we eat (IBS IBS IBS!!!!!). 
 
