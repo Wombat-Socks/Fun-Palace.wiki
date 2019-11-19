@@ -1,13 +1,13 @@
 # Welcome to our Fun-Palace wiki!
 > "Fun Palace is for palaces to palace around and have fun while they're doing it c: ", said Tom (2019, Inside Tom's Head). 
 
-## Füd Features:
+## Füd Featüres:
 * The Big-Cheap-Close-Leonardo's Matrix (Graphing the places we wanna eat at).
 * Bert (Our Machine Learning predictions and suggestions system for Füd). 
 * Bert provides predictions using our own measuring unit, **The WohmB™ (Ü)**. 
 * Poop tracker connected to the meals we eat (IBS IBS IBS!!!!!). 
 
-## SquänkÄpp Feätures:
+## SquänkApp Feätures:
 * Predicting messages based on the time (eg: Poop O'clock). 
 * Hotkeys for emergency broadcast.
 * Soundboard of **Squanks™**. 
