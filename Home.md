@@ -7,12 +7,12 @@
 * Bert provides predictions using our own measuring unit, **The WohmB™ (Ü)**. 
 * Poop tracker connected to the meals we eat (IBS IBS IBS!!!!!). 
 
-## SquankApp Features:
+## SquänkÄpp Feätures:
 * Predicting messages based on the time (eg: Poop O'clock). 
 * Hotkeys for emergency broadcast.
 * Soundboard of **Squanks™**. 
 
-## Calendar Features:
+## Calëndar Fëaturës:
 * **Cheeki wombats™** (Reminds us of inappropriate events and steal our current events).
 
 ## Additional Features:
